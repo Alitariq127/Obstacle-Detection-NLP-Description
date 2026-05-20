@@ -1,0 +1,7 @@
+ultralytics
+gradio
+sqlalchemy
+psycopg2-binary
+pandas
+numpy
+pillow
